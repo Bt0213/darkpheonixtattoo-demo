@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dark Phoenix Tattoo - Raigarh</title>
+<style>
+body{margin:0;background:#0a0a0a;color:#fff;font-family:Arial}
+a{color:#fff;text-decoration:none}
+.top{background:#ff2a2a;text-align:center;padding:8px;font-weight:bold;font-size:14px}
+header{padding:20px;text-align:center}
+h1{font-size:30px;margin:5px} h1 span{color:#ff2a2a}
+.btn{display:inline-block;background:#ff2a2a;padding:12px 20px;border-radius:25px;font-weight:bold;margin:5px}
+.btn2{background:#222;border:1px solid #444}
+.card{background:#151515;border:1px solid #2a2a2a;border-radius:14px;padding:16px;margin:14px}
+input,select{width:100%;padding:12px;margin:6px 0;border-radius:10px;border:1px solid #333;background:#111;color:#fff}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery div{background:#222;border-radius:12px;padding:30px 10px;text-align:center;font-size:28px}
+.gallery small{display:block;font-size:13px;color:#ccc;margin-top:5px}
+</style></head><body>
+
+<div class="top">🔥 Dark Phoenix Tattoo | Raigarh</div>
+
+<header>
+<h1>DARK PHOENIX <span>TATTOO</span></h1>
+<p>Get Inked. Make a Statement!<br>Professional Tattoo & Piercing Studio</p>
+<p>Raigarh, Chhattisgarh</p>
+<a class="btn" href="https://wa.me/918103809194?text=Hi%20Dark%20Phoenix%20Tattoo!%20I%20want%20to%20book%20a%20tattoo">📲 Book on WhatsApp</a>
+</header>
+
+<div class="card">
+<h2>✅ Why Dark Phoenix?</h2>
+<p>✅ Custom Tattoo Designs<br>✅ Body Piercing<br>✅ Safe & Hygienic Studio<br>✅ Experienced Artists</p>
+</div>
+
+<div class="card">
+<h2>🖼️ Gallery - Tap to Book</h2>
+<div class="gallery">
+<div>🐉<small>Dragon Tattoo</small><br><a class="btn" style="padding:6px 12px;font-size:13px" href="https://wa.me/918103809194?text=I%20want%20Dragon%20tattoo">Book</a></div>
+<div>🔥<small>Phoenix Tattoo</small><br><a class="btn" style="padding:6px 12px;font-size:13px" href="https://wa.me/918103809194?text=I%20want%20Phoenix%20tattoo">Book</a></div>
+<div>🦁<small>Lion Tattoo</small><br><a class="btn" style="padding:6px 12px;font-size:13px" href="https://wa.me/918103809194?text=I%20want%20Lion%20tattoo">Book</a></div>
+<div>💎<small>Piercing</small><br><a class="btn" style="padding:6px 12px;font-size:13px" href="https://wa.me/918103809194?text=I%20want%20Piercing">Book</a></div>
+</div>
+</div>
+
+<div class="card">
+<h2>🧮 Price Calculator</h2>
+<select id="size"><option value="999">Small (2-3 inch) - ₹999</option><option value="2499">Medium (4-6 inch) - ₹2,499</option><option value="4999">Large (7-10 inch) - ₹4,999</option></select>
+<button class="btn" onclick="calc()">Check Price</button>
+<p id="price" style="font-weight:bold"></p>
+<script>function calc(){let s=document.getElementById('size').value;document.getElementById('price').innerText='Estimated Price: ₹'+s;}</script>
+</div>
+
+<div class="card">
+<h2>🎨 Design Idea</h2>
+<input id="idea" placeholder="Example: Phoenix on back">
+<button class="btn" onclick="gen()">Generate Idea Card</button>
+<p id="gtext"></p>
+<script>function gen(){let v=document.getElementById('idea').value||'Custom Tattoo';document.getElementById('gtext').innerHTML='<b>'+v+'</b><br>Dark Phoenix Tattoo • Show this to artist.';}</script>
+</div>
+
+<div class="card">
+<h2>📍 Visit Us</h2>
+<p><b>Dark Phoenix Tattoo</b><br>Raigarh, Chhattisgarh</p>
+<p>📞 +91 81038 09194</p>
+<a class="btn btn2" href="https://wa.me/918103809194">Chat on WhatsApp</a>
+</div>
+<p style="text-align:center;color:#777;padding:10px;font-size:12px">Demo Website • Made for Dark Phoenix Tattoo</p>
+</body></html>
